@@ -1,4 +1,4 @@
-# Project 01 — Seed-based Graph Matching
+# Project 01: Seed-based Graph Matching
 
 Privacy Aware Computing | Required project
 
