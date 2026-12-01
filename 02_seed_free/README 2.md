@@ -1,4 +1,4 @@
-# Project 2 — Seed-free graph matching
+# Project 2: Seed-free graph matching
 
 ## Setup
 Run from the `02_seed_free` directory. Use the supplied `environment.yml` and Python 3.11. The experiments were run with Python 3.11.18 on Windows. If the shared environment already exists, skip creation.
@@ -32,4 +32,4 @@ The first two commands use only `student/seed_free/train` and `student/seed_free
 - `results/test_predictions/<instance>/predictions.csv`: 18 files, exactly `node_a,node_b`.
 - `project2_report.md`: methodology, results and limitations.
 
-Keep the original instructor data in `student/seed_free/`. No other project's seeds or mappings are needed. Expected verification: 18 files, 11,400 pairs, unique and valid node IDs in both columns, full coverage. Hidden Test accuracy is not available. Timings vary by machine.
+Keep the original data in `student/seed_free/`. No other project's seeds or mappings are needed. Expected verification: 18 files, 11,400 pairs, unique and valid node IDs in both columns, full coverage. Hidden Test accuracy is not available. Timings vary by machine.
