@@ -1,8 +1,8 @@
-# Project 3 — Membership Inference and Early Stopping
+# Project 3: Membership Inference and Early Stopping
 
 ## Environment
 
-Use the supplied `environment.yml` and the supplied `data/digits/digits.csv`. The experiment was executed with Python 3.11.18 in the `privacy_projects` Conda environment. Matplotlib 3.11.2 was additionally installed for plotting; the instructor's environment file was left unchanged.
+Use the supplied `environment.yml` and the supplied `data/digits/digits.csv`. The experiment was executed with Python 3.11.18 in the `privacy_projects` Conda environment. Matplotlib 3.11.2 was additionally installed for plotting; the given environment file was left unchanged.
 
 From the `03_membership_inference` folder, run:
 
