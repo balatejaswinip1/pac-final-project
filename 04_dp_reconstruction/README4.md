@@ -1,10 +1,10 @@
-# Project 4 — Ten-step reconstruction and differential privacy
+# Project 4: Ten-step reconstruction and differential privacy
 
-Privacy Aware Computing | Additional/bonus project (subject to latest course announcement)
+Privacy Aware Computing | Additional/bonus project
 
 ## Setup
 
-Run from `04_dp_reconstruction/` using the existing `privacy_projects` Conda environment. The experiments used Python 3.11.18 on Windows and the instructor's `environment.yml`. Matplotlib is additionally required for figures.
+Run from `04_dp_reconstruction/` using the existing `privacy_projects` Conda environment. The experiments used Python 3.11.18 on Windows and the given  `environment.yml`. Matplotlib is additionally required for figures.
 
 ```powershell
 # Create only if the environment does not already exist.
@@ -13,7 +13,7 @@ conda activate privacy_projects
 python -m pip install matplotlib==3.11.2
 ```
 
-Keep the instructor's `public.npz`, `validation/`, `observations/`, `scenario.json`, `START_HERE.txt` and `DP_STUDENT_10STEPS.txt` in their original locations. No external Digits dataset is required or permitted.
+Keep the given `public.npz`, `validation/`, `observations/`, `scenario.json`, `START_HERE.txt` and `DP_STUDENT_10STEPS.txt` in their original locations. No external Digits dataset is required or permitted.
 
 ## Reproduction and verification
 
@@ -78,4 +78,4 @@ Plain matching uses all ten parameter differences within one trajectory; the pri
 
 The brace notation denotes three separate files per seed. Expected shapes are (100,1,64), (50,2,64), (25,4,64); each contains only `images`. All three repeats use the same 100 hidden images, not independent datasets.
 
-See `project4_report.md` for exact public-validation metrics and limitations. Hidden-Test reconstruction accuracy and instructor utility scores are pending instructor evaluation. Runtime and numerical precision can vary across platforms.
+
