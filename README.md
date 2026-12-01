@@ -1,4 +1,4 @@
-# Privacy Aware Computing — Final Project
+# Privacy Aware Computing Final Project
 
 ## Overview
 
@@ -8,16 +8,16 @@ The projects investigate privacy vulnerabilities in anonymized graphs and machin
 
 ## Projects
 
-### Project 1 — Seed-Based Graph De-anonymization
+### Project 1: Seed-Based Graph De-anonymization
 Recovering node correspondences between anonymized graphs using known seed mappings and structural information.
 
-### Project 2 — Seed-Free Graph De-anonymization
+### Project 2: Seed-Free Graph De-anonymization
 Recovering node correspondences using structural features without any known mappings.
 
-### Project 3 — Membership Inference and Early Stopping
+### Project 3: Membership Inference and Early Stopping
 Evaluating membership inference attacks and the effectiveness of early stopping as a privacy defense.
 
-### Project 4 — Data Reconstruction and Differential Privacy (Bonus Project)
+### Project 4: Data Reconstruction and Differential Privacy (Bonus Project)
 Investigating image reconstruction from model parameter updates and evaluating the effectiveness of gradient clipping and differential privacy.
 
 ## Documentation
