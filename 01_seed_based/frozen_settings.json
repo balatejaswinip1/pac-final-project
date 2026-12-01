@@ -1,0 +1,36 @@
+
+{
+    "method": "iterative_matching",
+    "structural_features": [
+        "degree",
+        "mean_neighbor_degree",
+        "neighbor_degree_std",
+        "clustering_coefficient",
+        "two_hop_neighbor_count"
+    ],
+    "normalization": "joint_z_score",
+    "structural_distance": "euclidean",
+    "seed_distance": "cityblock",
+    "seed_weight": 2.0,
+    "confidence_threshold": 0.5,
+    "minimum_shared_connections": 2,
+    "max_iterations": 5,
+    "assignment": "hungarian",
+    "preserve_original_seeds": true,
+    "prediction_rejection": false,
+    "seed_configurations": [
+        "random_01",
+        "random_05",
+        "random_10",
+        "degree_01",
+        "degree_05",
+        "degree_10"
+    ],
+    "primary_seed_percentage": 5,
+    "selection_metric": "validation_unseeded_recall",
+    "tuning_splits": [
+        "train",
+        "val"
+    ],
+    "test_used_for_tuning": false
+}

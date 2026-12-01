@@ -1,0 +1,39 @@
+
+{
+    "method": "structural_matching",
+    "structural_features": [
+        "degree",
+        "mean_neighbor_degree",
+        "neighbor_degree_std",
+        "minimum_neighbor_degree",
+        "maximum_neighbor_degree",
+        "median_neighbor_degree",
+        "clustering_coefficient",
+        "two_hop_neighbor_count",
+        "mean_two_hop_neighbor_degree",
+        "pagerank",
+        "mean_neighbor_clustering"
+    ],
+    "normalization": "joint_z_score",
+    "distance_metric": "euclidean",
+    "assignment": "hungarian",
+    "confidence_method": "minimum_row_column_margin",
+    "confidence_threshold": null,
+    "prediction_rejection": false,
+    "iterative_refinement": false,
+    "use_seeds": false,
+    "selection_metric": "validation_macro_f1",
+    "evaluated_thresholds": [
+        null,
+        0.0,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+    ],
+    "tuning_splits": [
+        "train",
+        "val"
+    ],
+    "test_used_for_tuning": false
+}

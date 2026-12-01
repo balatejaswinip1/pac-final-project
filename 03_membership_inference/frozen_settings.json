@@ -1,0 +1,25 @@
+{
+    "hidden_layers": [
+        64,
+        32
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "alpha": 0.0001,
+    "max_epochs": 600,
+    "patience": 10,
+    "preprocessing": "StandardScaler",
+    "attack_classifier": "LogisticRegression",
+    "attack_regularization_C": 1.0,
+    "threshold_selection": "shadow_validation_balanced_accuracy",
+    "seeds": [
+        42,
+        43,
+        44
+    ],
+    "development_shadows": 3,
+    "calibration_shadows": 1,
+    "target_validation_excluded_from_attack_test": true
+}
